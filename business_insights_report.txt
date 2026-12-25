@@ -1,0 +1,22 @@
+WEBSITE TRAFFIC ANALYSIS
+BUSINESS INSIGHTS AND RECOMMENDATIONS
+==================================================
+
+Total Records: 2000
+Total Traffic Sources: 5
+
+BUSINESS RECOMMENDATIONS
+--------------------------------------------------
+1. Focus on understanding and maintaining the Organic traffic source because it contributes the highest number of records.
+
+2. Investigate the Referral source because it has the highest average session duration.
+
+3. Investigate landing pages and visitor experience associated with Social traffic, which has the highest average recorded bounce rate.
+
+4. Further investigate Referral traffic because it has the highest average recorded conversion-rate value. Validate the conversion metric before making budget decisions.
+
+
+DATASET LIMITATIONS
+--------------------------------------------------
+The dataset does not contain unique user IDs, session IDs, page URLs or explicit conversion events.
+Conversion rate values require further validation before drawing definitive business conclusions.
